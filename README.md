@@ -4,6 +4,8 @@
 
 | 版本   | 更新时间   | 下载链接                                                     |
 | ------ | ---------- | ------------------------------------------------------------ |
+| v1.6.3 | 2026.12.13 | [下载 APK](https://github.com/Chenirop/DDL_Reminder/releases/download/v1.6.3/DDL-Reminder-v1.6.3.apk) |
+| v1.6.2 | 2026.11.22 | [下载 APK]((https://github.com/Chenirop/DDL_Reminder/releases/download/v1.6.2/DDL-Reminder-v1.6.2.apk)) |
 | v1.6.1 | 2026.11.21 | [下载 APK](https://github.com/Chenirop/DDL_Reminder/releases/download/v1.6.1/DDL-Reminder-v1.6.1.apk) |
 | v1.6.0 | 2026.11.14 | [下载 APK](https://github.com/Chenirop/DDL_Reminder/releases/download/v1.6.0/DDL-Reminder-v1.6.0.4.apk) |
 
